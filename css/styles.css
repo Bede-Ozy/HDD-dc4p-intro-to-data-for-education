@@ -1912,6 +1912,139 @@ html, body {
 }
 
 /* ==========================================================================
+   Subtle Slide Card Entrance Animations
+   ========================================================================== */
+
+@keyframes cardEnter {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.slide-canvas .photo-card,
+.slide-canvas .panel-card,
+.slide-canvas .panel-card-white,
+.slide-canvas .stage-card,
+.slide-canvas .cat-card,
+.slide-canvas .source-item,
+.slide-canvas .central-hub,
+.slide-canvas .approach-item,
+.slide-canvas .prog-step,
+.slide-canvas .example-card,
+.slide-canvas .scenario-card,
+.slide-canvas .stage-5-card,
+.slide-canvas .case-study-box,
+.slide-canvas .module-card,
+.slide-canvas .benefit-card,
+.slide-canvas .compare-col,
+.slide-canvas .discuss-item,
+.slide-canvas .takeaway-item,
+.slide-canvas .motto-card,
+.slide-canvas .next-day-card,
+.slide-canvas .laurevo-card,
+.slide-canvas .closing-banner,
+.slide-canvas .callout-strip,
+.slide-canvas .compare-note {
+  animation: cardEnter 0.42s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.slide-canvas .photo-card:nth-child(1),
+.slide-canvas .stage-card:nth-child(1),
+.slide-canvas .cat-card:nth-child(1),
+.slide-canvas .source-item:nth-child(1),
+.slide-canvas .approach-item:nth-child(1),
+.slide-canvas .prog-step:nth-child(1),
+.slide-canvas .scenario-card:nth-child(1),
+.slide-canvas .stage-5-card:nth-child(1),
+.slide-canvas .module-card:nth-child(1),
+.slide-canvas .benefit-card:nth-child(1),
+.slide-canvas .compare-col:nth-child(1),
+.slide-canvas .discuss-item:nth-child(1),
+.slide-canvas .takeaway-item:nth-child(1) { animation-delay: 0.04s; }
+
+.slide-canvas .photo-card:nth-child(2),
+.slide-canvas .stage-card:nth-child(2),
+.slide-canvas .cat-card:nth-child(2),
+.slide-canvas .source-item:nth-child(2),
+.slide-canvas .approach-item:nth-child(2),
+.slide-canvas .prog-step:nth-child(2),
+.slide-canvas .scenario-card:nth-child(2),
+.slide-canvas .stage-5-card:nth-child(2),
+.slide-canvas .module-card:nth-child(2),
+.slide-canvas .benefit-card:nth-child(2),
+.slide-canvas .compare-col:nth-child(2),
+.slide-canvas .discuss-item:nth-child(2),
+.slide-canvas .takeaway-item:nth-child(2) { animation-delay: 0.09s; }
+
+.slide-canvas .photo-card:nth-child(3),
+.slide-canvas .stage-card:nth-child(3),
+.slide-canvas .cat-card:nth-child(3),
+.slide-canvas .source-item:nth-child(3),
+.slide-canvas .approach-item:nth-child(3),
+.slide-canvas .prog-step:nth-child(3),
+.slide-canvas .scenario-card:nth-child(3),
+.slide-canvas .stage-5-card:nth-child(3),
+.slide-canvas .module-card:nth-child(3),
+.slide-canvas .benefit-card:nth-child(3),
+.slide-canvas .discuss-item:nth-child(3),
+.slide-canvas .takeaway-item:nth-child(3) { animation-delay: 0.14s; }
+
+.slide-canvas .photo-card:nth-child(4),
+.slide-canvas .stage-card:nth-child(4),
+.slide-canvas .cat-card:nth-child(4),
+.slide-canvas .source-item:nth-child(4),
+.slide-canvas .approach-item:nth-child(4),
+.slide-canvas .prog-step:nth-child(4),
+.slide-canvas .scenario-card:nth-child(4),
+.slide-canvas .stage-5-card:nth-child(4),
+.slide-canvas .module-card:nth-child(4),
+.slide-canvas .benefit-card:nth-child(4),
+.slide-canvas .takeaway-item:nth-child(4) { animation-delay: 0.19s; }
+
+.slide-canvas .cat-card:nth-child(5),
+.slide-canvas .source-item:nth-child(5),
+.slide-canvas .prog-step:nth-child(5),
+.slide-canvas .stage-5-card:nth-child(5),
+.slide-canvas .module-card:nth-child(5),
+.slide-canvas .benefit-card:nth-child(5),
+.slide-canvas .takeaway-item:nth-child(5) { animation-delay: 0.24s; }
+
+.slide-canvas .cat-card:nth-child(6),
+.slide-canvas .source-item:nth-child(6),
+.slide-canvas .prog-step:nth-child(6),
+.slide-canvas .module-card:nth-child(6),
+.slide-canvas .benefit-card:nth-child(6) { animation-delay: 0.29s; }
+
+.slide-canvas .cat-card:nth-child(7),
+.slide-canvas .source-item:nth-child(7),
+.slide-canvas .module-card:nth-child(7),
+.slide-canvas .benefit-card:nth-child(7) { animation-delay: 0.34s; }
+
+.slide-canvas .cat-card:nth-child(8),
+.slide-canvas .module-card:nth-child(8),
+.slide-canvas .benefit-card:nth-child(8) { animation-delay: 0.39s; }
+
+.slide-canvas .closing-banner,
+.slide-canvas .callout-strip,
+.slide-canvas .example-card,
+.slide-canvas .case-study-box,
+.slide-canvas .compare-note {
+  animation-delay: 0.22s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .slide-canvas * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* ==========================================================================
    Mobile View: Cascading Scrollable Layout (< 768px when not fullscreen)
    Desktop view (>= 768px) strictly uses the 16:9 PowerPoint canvas.
    ========================================================================== */
