@@ -23,8 +23,6 @@
   const notesBody = document.getElementById('notes-body');
 
   const fullscreenBtn = document.getElementById('fullscreen-btn');
-  const fsEnterIcon = document.getElementById('fs-enter-icon');
-  const fsExitIcon = document.getElementById('fs-exit-icon');
 
   const slides = window.DAY1_SLIDES || [];
   let currentIndex = 0;
@@ -172,8 +170,6 @@
     isFullscreen = active;
     appEl.classList.toggle('is-fullscreen', active);
     fullscreenBtn.setAttribute('aria-pressed', String(active));
-    fsEnterIcon.hidden = active;
-    fsExitIcon.hidden = !active;
 
     if (!active) {
       appEl.classList.remove('controls-hidden');
