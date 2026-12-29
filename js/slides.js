@@ -28,16 +28,13 @@
   };
 
   function henotesLogoSvg(lightText = false) {
-    const textColor = lightText ? '#ffffff' : '#010f40';
+    const src = lightText
+      ? 'logo/Henote Logo PNG white.png'
+      : 'logo/Henote Logo PNG blue.png';
+    const height = lightText ? '38px' : '22px';
     return `
       <span class="henotes-mark">
-        <svg width="26" height="26" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-          <rect width="32" height="32" rx="7" fill="#226ff8"/>
-          <rect x="7" y="8" width="4" height="16" rx="1.5" fill="#ffffff"/>
-          <rect x="21" y="8" width="4" height="16" rx="1.5" fill="#ffffff"/>
-          <rect x="11" y="14" width="10" height="4" rx="1.5" fill="#00c6ff"/>
-        </svg>
-        <span style="font-family:var(--font-display);font-weight:800;font-size:14px;color:${textColor};letter-spacing:-0.01em;">HENOTES <span style="font-weight:600;color:#226ff8;">DATA DOSSIER</span></span>
+        <img src="${src}" alt="Henotes Data Dossier" style="height:${height};width:auto;object-fit:contain;display:block;" />
       </span>
     `;
   }

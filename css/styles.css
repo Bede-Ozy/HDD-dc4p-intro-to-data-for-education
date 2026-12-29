@@ -154,6 +154,13 @@ html, body {
   display: inline-block;
 }
 
+.brand-icon-img {
+  height: 18px;
+  width: auto;
+  display: block;
+  object-fit: contain;
+}
+
 .brand-divider {
   color: var(--border);
 }
