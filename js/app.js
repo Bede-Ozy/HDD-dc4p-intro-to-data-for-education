@@ -25,7 +25,6 @@
   const fullscreenBtn = document.getElementById('fullscreen-btn');
   const fsEnterIcon = document.getElementById('fs-enter-icon');
   const fsExitIcon = document.getElementById('fs-exit-icon');
-  const fullscreenLabel = document.getElementById('fullscreen-label');
 
   const slides = window.DAY1_SLIDES || [];
   let currentIndex = 0;
@@ -175,7 +174,6 @@
     fullscreenBtn.setAttribute('aria-pressed', String(active));
     fsEnterIcon.hidden = active;
     fsExitIcon.hidden = !active;
-    fullscreenLabel.textContent = active ? 'Exit' : 'Present';
 
     if (!active) {
       appEl.classList.remove('controls-hidden');

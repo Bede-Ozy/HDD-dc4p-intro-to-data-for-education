@@ -217,6 +217,10 @@ html, body {
   color: var(--white);
 }
 
+.tool-btn-icon {
+  padding: 7px 9px;
+}
+
 .icon-btn {
   padding: 6px;
   border: none;
